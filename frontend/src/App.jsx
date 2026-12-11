@@ -68,31 +68,38 @@ function App() {
   // gets image based on genre
   const getGenreImage = (genres) => {
     if(genres){
+      if(genres.includes('sports')){
         if(genres.includes('football')){
-            return '/football.png'
+          return '/football.png'
         }
         else if(genres.includes('baseball')){
-            return '/baseball.png'
+          return '/baseball.png'
         }
-        else if(genres.includes('sports')){ // default for sports
-            return '/basketball.png'
+        return '/basketball.png' // default for all sports
+      }
+
+      if(genres.includes('youtube')){
+        if(genres.includes('minecraft')){
+          return '/squareGuy.png'
         }
         else if(genres.includes('gaming')){
-            return '/gameController.png'
+          return '/gameController.png'
         }
-        else if(genres.includes('finance')){
-            return '/money.png'
+        return '/playButton.png'
+      }
+
+      if(genres.includes('news')){ // doesn't include sports news because all sports should have returned at this point
+        if(genres.includes('finance')){
+          return '/money.png'
         }
         else if(genres.includes('right')){
-            return '/elephant.png'
+          return '/elephant.png'
         }
         else if(genres.includes('left')){
-            return '/donkey.png'
+          return '/donkey.png'
         }
-        // after other types of news so specific types are picked first
-        else if(genres.includes('news')){
-            return '/book.png'
-        }
+        return '/book.png' // default for all news
+      }
     }
     return null
 }

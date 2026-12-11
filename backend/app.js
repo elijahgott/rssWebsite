@@ -48,12 +48,12 @@ const rssFeedsList = [
     {
         title: "YouTube - EthosLab",
         url: "https://www.youtube.com/feeds/videos.xml?channel_id=UCFKDEp9si4RmHFWJW1vYsMA",
-        genres: ['youtube', 'gaming']
+        genres: ['youtube', 'gaming', 'minecraft']
     },
     {
         title: "YouTube - BdoubleO100",
         url: "https://www.youtube.com/feeds/videos.xml?channel_id=UClu2e7S8atp6tG2galK9hgg",
-        genres: ['youtube', 'gaming']
+        genres: ['youtube', 'gaming', 'minecraft']
     },
     {
         title: "YouTube - Alex Webb",
@@ -73,12 +73,12 @@ const rssFeedsList = [
     {
         title: "YouTube - cscoopVEVO",
         url: "https://www.youtube.com/feeds/videos.xml?channel_id=UCFSnAipx-2xRlR-209Rz5cA",
-        genres: ['youtube', 'gaming']
+        genres: ['youtube', 'gaming', 'minecraft']
     },
     {
         title: "YouTube - docm77",
         url: "https://www.youtube.com/feeds/videos.xml?channel_id=UC4O9HKe9Jt5yAhKuNv3LXpQ",
-        genres: ['youtube', 'gaming']
+        genres: ['youtube', 'gaming', 'minecraft']
     },
     {
         title: "YouTube - KennyForReal",
@@ -88,7 +88,7 @@ const rssFeedsList = [
     {
         title: "YouTube - Keralis",
         url: "https://www.youtube.com/feeds/videos.xml?channel_id=UCcJgOennb0II4a_qi9OMkRA",
-        genres: ['youtube', 'gaming']
+        genres: ['youtube', 'gaming', 'minecraft']
     },
     {
         title: "YouTube - Mind Pulp",
